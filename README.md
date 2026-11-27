@@ -1,7 +1,7 @@
 <a href="https://www.rajpurohit.me">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg">
-    <img src="assets/hero-light.jpg" alt="Hi, I'm Ramcharan. I build LLM and vision-powered products, both the user-facing features and the backend APIs behind them." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/top-dark.jpg">
+    <img src="assets/top-light.jpg" alt="Hi, I'm Ramcharan" width="100%">
   </picture>
 </a>
 
@@ -22,24 +22,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.dypol.dev/"><img src="assets/dypol.jpg" alt="DyPol"></a>
+      <a href="https://www.dypol.dev/"><img src="assets/dypol.jpg" alt="Hi, I'm Ramcharan"></a>
       <br><b><a href="https://github.com/RamcharanRajpurohit/dypol">DyPol</a></b>
       <br>AI Engineering Analyst for Startup Founders
     </td>
     <td width="50%" valign="top">
-      <a href="https://algolab.rajpurohit.me/"><img src="assets/algolab.jpg" alt="AlgoLab"></a>
+      <a href="https://algolab.rajpurohit.me/"><img src="assets/algolab.jpg" alt="Hi, I'm Ramcharan"></a>
       <br><b><a href="https://github.com/RamcharanRajpurohit/DSAVisualizer">AlgoLab</a></b>
       <br>Interactive Data Structures &amp; Algorithms Visualizer
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://devplaza.rajpurohit.me/"><img src="assets/devplaza.jpg" alt="Dev Plaza"></a>
+      <a href="https://devplaza.rajpurohit.me/"><img src="assets/devplaza.jpg" alt="Hi, I'm Ramcharan"></a>
       <br><b><a href="https://github.com/RamcharanRajpurohit/devplaza">Dev Plaza</a></b>
       <br>Competitive Programming Profile Hub
     </td>
     <td width="50%" valign="top">
-      <a href="https://huggingface.co/spaces/AaravDB/sketch-to-photo-retrieval"><img src="assets/sketch.jpg" alt="Sketch-to-photo retrieval"></a>
+      <a href="https://huggingface.co/spaces/AaravDB/sketch-to-photo-retrieval"><img src="assets/sketch.jpg" alt="Hi, I'm Ramcharan"></a>
       <br><b><a href="https://github.com/RamcharanRajpurohit/sketch-to-photo-retrieval">Sketch-to-photo retrieval</a></b>
       <br>Sketch-to-photo retrieval with CLIP + Grad-CAM stroke attribution
     </td>
