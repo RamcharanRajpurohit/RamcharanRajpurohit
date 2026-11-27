@@ -1,7 +1,7 @@
 <a href="https://www.rajpurohit.me">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-    <img src="assets/banner-light.jpg" alt="Hi, I'm Ramcharan. I build LLM and vision-powered products, both the user-facing features and the backend APIs behind them." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg">
+    <img src="assets/hero-light.jpg" alt="Hi, I'm Ramcharan. I build LLM and vision-powered products, both the user-facing features and the backend APIs behind them." width="100%">
   </picture>
 </a>
 
